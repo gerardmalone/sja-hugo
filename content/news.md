@@ -2,7 +2,7 @@
 title: "News"
 draft: false
 ---
-## Our Lord Jesus Christ, King of the Universe — Sunday 22nd November 2026
+## First Sunday of Advent — Sunday 29th November 2026
 
 ## Catholic Voice
 
@@ -10,28 +10,45 @@ Latest copy (November) can be found [by clicking this link](https://issuu.com/ca
 
 ## Message from Father Peter
 
-This weekend is the Feast of Christ the King, also known as ‘Stir Up Sunday’ as today is the day by which you should have all made your Christmas Cakes and Puddings. Stir Up Sunday started back in Victorian times, and was a tradition where families would come together to get their fruit puddings stirred up, steamed and stored ahead of Christmas.
+I’ve said it before and you’ll hear me say it again: Lent is two weeks too long and Advent is two weeks too short! Advent is the most beautiful of all the liturgical seasons but it can get lost in the run up to Christmas. Fortunately at SJSP we have a whole Advent programme, which, even if you can’t make every service and Mass, is filled with opportunities to remind ourselves, our families, and our world of what we are truly preparing for at Christmas.
 
-Each member of the family would take a turn to give all the ingredients a good mix and help tick off the first task of the festive season, stirring from east to west to follow the direction the Wise Men travelled to see the infant Jesus, and adding a coin. Apparently, Victorian Christmas Puddings (and maybe modern ones, who knows) had exactly thirteen ingredients to represent Christ and the Twelve Apostles. It is thought that the name ‘Stir Up’ Sunday comes from the opening line of the Collect for Mass from the Book of Common Prayer (our new translation seems to have no truck with jolly Victorian traditions, alas). It’s very appropriate for all our Christmas preparations:
+Every Monday in one of our churches we have Advent Vespers and Benediction, a simple half-hour service which on a cold winter’s night can bring us a little of the light and warmth of the coming of Jesus as we recite the psalms and honour his presence in the Blessed Sacrament. Both our own St. Peter’s School and St. Bede’s each year put on beautiful Advent Services, which truly celebrate Advent, this great time of preparation, rather than pre-empting Christmas in advance.
 
-> Stir up the will of your faithful, we pray O Lord,  
-> That, striving more eagerly to bring your divine work to fruitful completion,  
-> They may receive in greater measure the healing remedies your kindness bestows.  
-> Through Christ our Lord. Amen.
+On the Fourth Sunday of Advent we have a very special SJSP Nativity at SJ’s at 3pm for both children and adults alike, with music specially composed by Simon Cox, with a few lyrics from me – and everyone is welcome into the hall afterwards where there may well be a very special visitor. The Sunday Mass timetable continues each weekend – with the Christmas Fayre at SP’s next Sunday, and a Christmas brunch at SJ’s on the 13th.
 
-Please take an Advent Leaflet which details all the Advent and Christmas Services and Celebrations – and perhaps take one for family, friends and neighbours, that the joy of Advent and Christmas might be ‘stirred up’ in them!
+And then with all these moments of grace we will hopefully be ready to truly celebrate our wonderful Christmas Masses: 6pm at SJ’s and 8pm, preceded by Carols and Readings, at SP’s on Christmas Eve, and 9:15am at SJ’s and 10:30am at SP’s on Christmas Day, after which I’ll pop up to Stella Matutina and celebrate a Mass for the nuns and residents there. Let’s make Advent a wonderful time of grace and preparation – spiritual, and yes material, and let’s look forward to a Blessed Christmas and a Happy New Year.
+
+> Lord Jesus, Master of both light and darkness, send your Holy Spirit upon our preparations. Quiet our busy minds and anxious hearts so we can hear your voice. Help us walk in hope and watch for your coming with joy. Come, Lord Jesus. Amen.
+
+---
+
+## First Week of the Month at SJSP’s
+
+Please join us for these wonderful liturgies!
+
+- Monday 30th November: Evening Prayer and Benediction at St. Peter’s at 7pm
+
+- Wednesday 2nd December: Mass at Saltcotes Cemetery at 10am.
+
+- Friday 4th December: First Friday Mass & Anointing of the Sick at St. Joseph’s at 2pm, followed by Refreshments in the Parish Hall.
 
 ---
 
 ## Month of the Holy Souls
 
-November is the Month of the Holy Souls: your November Lists can be placed in the box on the sanctuary to be remembered throughout the month. O God, the author of mercy, the lover of the salvation of mankind; we address thy clemency, in behalf of our brethren, relations, and benefactors, who are departed this life, that by the intercession of blessed Mary, ever virgin, and of all the saints, thou wouldst receive them into the enjoyment of eternal happiness; through Christ our Lord. Amen.
+November is the Month of the Holy Souls: your November Lists can be placed in the box on the sanctuary to be remembered in these last few days of the month.
 
 ---
 
-## Feast of Christ the King
+## Advent Vespers
 
-This Sunday is the Feast of Christ the King, the last Sunday in the Year of the Church, after which we begin a New Year with the First Sunday of Advent. Please take an Advent Leaflet detailing our Advent Programme as well as the Christmas Mass Times.
+Every Monday of Advent at 7pm in one of our churches. Please make some time for spiritual preparation for Christmas.
+
+---
+
+## Cleaning St. Joseph’s
+
+There will be a meeting in the Presbytery this Wednesday at 6pm (with sherry, FrP) for anyone willing to help start a cleaning group for the church, beginning with a thorough Christmas clean. All welcome.
 
 ---
 
@@ -43,13 +60,19 @@ The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and
 
 ## The Advent Posada
 
-As Advent approaches the opportunity to be an Inn Keeper, and house for an evening the Statue of the Travelling Holy Family on the journey to Bethlehem is again open to all members of the Parish. Please add your name to the list at the back of church.
+As Advent approaches the Statue of the Travelling Holy Family on the journey to Bethlehem is again journeying around the Parish. As we all travel through life, unite us in your love and help us to draw comfort and strength from one another and to grow in love and grace. Through Christ our Lord, Amen.
 
 ---
 
 ## Advent Booklets and Christmas Items
 
 'Walk with me in Advent' booklets are available to buy at the back of Church or from the Repository at £1.50. Religious Christmas Cards, Advent Candles & Nativity scenes are now available.
+
+---
+
+## Christmas Fair at St. Peter’s
+
+Sunday 6th December at St. Peter’s after 10:30am Mass. Everyone is welcome for stalls, refreshments and games.
 
 ---
 
@@ -67,15 +90,9 @@ During the weeks leading up to Christmas, any extra Food Bank offerings, perhaps
 
 ---
 
-## Christmas Fair at St. Peter’s
-
-Sunday 6th December at St. Peter’s after 10:30am Mass. Everyone is welcome for stalls, refreshments and games.
-
----
-
 ## “Christmas Farm”
 
-A new musical nativity for children and other animals, Sunday 20th December at 3pm at St. Joseph’s.
+A new musical nativity for children and other animals, Sunday 20th December at 3pm at St. Joseph’s. Refreshments in the hall and a special visitor will follow.
 
 ---
 
@@ -91,7 +108,7 @@ St. Joseph’s Care £241:01
 
 ## Please Pray
 
-Please pray for all who have died recently, especially Jim Baker, Canon Harry Doyle, John Harbottle, Camillla Woolner, Keith Oglesby and Lena Beesley, and those whose anniversaries occur about this time: Filip Nowaczyk, Billy Valentine, Ben Cawthorn, Sr. Teresa Malone, Sr. Margaret Murphy, May White, Geraldine Taylor, Richard Thomas, Brian Clarke, Jean Challoner, John Joseph Le Saint, Fr. Patrick O’Dea, Eric Wormleighton and Frederick Dronsfield.
+Please pray for all who have died recently, especially Jim Baker, Eren Wright, John Harbottle, Keith Oglesby and Lena Beesley, and those whose anniversaries occur about this time: Frederick Dronsfield, Kathryn Bennett, Jean Challoner, John Joseph Le Saint, Eric Wormleighton, Alan Bealey, Maureen Hydes, John Cross, Fr. Billy Bootle, Sr. Mary Lalor, Pat Metcalfe, Stuart Peacock, Helena McClurg and Barbara Brandford.
 
 ---
 
@@ -103,7 +120,7 @@ CHILDREN’S LITURGY at Sunday Morning Mass!
 
 ## Coffee & Bacon Butties
 
-COFFEE & BACON BUTTIES after 9.15am Mass this week. (No Christmas Pudding yet – it still has to be stirred. FrP)
+COFFEE & BACON BUTTIES after 9.15am Mass this week. (Mince pies coming soon. FrP)
 
 ---
 
@@ -139,13 +156,13 @@ every Thursday after 10am Mass in Church, for this beautiful prayer. All welcome
 
 ## Rotas
 
-Rotas for weekend 28th - 29th November
+Rotas for weekend 5th - 6th December
 
-Readers Sat 6pm: Catherine Ralston 9.15am: Maria Hall
+Readers Sat 6pm: Mary Wren-Hilton 9.15am: Peter Benning
 
-Meet and Greet Sat 6pm: C.Williams
+Meet and Greet Sat 6pm: M & D Ghee
 
-9.15am: P Benning and M Herron Euch. Minister: Catherine
+9.15am: M Skene and M Lehman Euch. Minister: Wanda
 
 ---
 
