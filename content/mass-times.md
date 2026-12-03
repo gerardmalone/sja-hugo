@@ -8,47 +8,6 @@ aliases:
 
 ## Feasts and Intentions this week
 
-### Weekend: First Sunday of Advent 'B'
-
-**Saturday 28th**  
-6pm — St. Joseph’s  
-Mass: People of the Parishes
-
-**Sunday 29th**  
-9:15am — St. Joseph’s  
-Mass: William and Mary Murray  
-10:30am — St. Peter’s  
-Mass: Alex Woolrich for a Speedy Recovery
-
----
-
-**Monday 30th**  
-9am — St. Peter’s  
-Mass: Deceased of Gleeson and Reid Families followed by Exposition and Confessions till 10am  
-1:15pm — Lytham Crematorium Service for Keith Oglesby  
-7pm — St. Peter’s  
-Advent Vespers I and Benediction
-
-**Tuesday 1st**  
-10am — St. Joseph’s  
-Mass: Alan Bealey preceded by Exposition and Confessions till 9:55am
-
-**Wednesday 2nd**  
-10am — Saltcotes  
-Mass: Maria Carlotta D’ Cruz  
-12:15pm — St Peter’s  
-Funeral Service for Lena Beesley
-
-**Thursday 3rd**  
-10am — St. Joseph’s  
-Mass: For a Grandson
-
-**Friday 4th**  
-2pm — St. Joseph’s  
-Mass and Anointing of the Sick: Roseanne and Patrick Scott
-
----
-
 ### Weekend: Second Sunday of Advent 'B'
 
 **Saturday 5th**  
@@ -60,6 +19,40 @@ Mass: In Memory of Mark William Pollard
 Mass: People of the Parishes  
 10:30am — St. Peter’s  
 Mass: Vera McLaughlin 100th Birthday Remembrance
+
+---
+
+**Monday 7th**  
+9am — St. Peter’s  
+Mass: Barbara Waring followed by Exposition and Confessions till 10am  
+12:30pm — St. Joseph’s  
+Requiem Mass for Jim Baker  
+7pm — St. Joseph’s  
+Advent Vespers and Benediction
+
+**Tuesday 8th**  
+10am — St. Joseph’s  
+Mass: In Memory of Norman Barnes preceded by Exposition and Confessions till 9:55am
+
+**Wednesday 9th**  
+9am — No Mass today
+
+**Thursday 10th**  
+10am — No Mass today
+
+---
+
+### Weekend: Third Sunday of Advent 'B'
+
+**Saturday 12th**  
+6pm — St. Joseph’s  
+Mass: Josie and Kathleen
+
+**Sunday 13th**  
+9:15am — St. Joseph’s  
+Mass: People of the Parishes  
+10:30am — St. Peter’s  
+Mass: Ann Scott
 
 ---
 

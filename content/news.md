@@ -2,7 +2,7 @@
 title: "News"
 draft: false
 ---
-## First Sunday of Advent — Sunday 29th November 2026
+## Second Sunday of Advent — Sunday 6th December 2026
 
 ## Catholic Voice
 
@@ -10,51 +10,33 @@ Latest copy (November) can be found [by clicking this link](https://issuu.com/ca
 
 ## Message from Father Peter
 
-I’ve said it before and you’ll hear me say it again: Lent is two weeks too long and Advent is two weeks too short! Advent is the most beautiful of all the liturgical seasons but it can get lost in the run up to Christmas. Fortunately at SJSP we have a whole Advent programme, which, even if you can’t make every service and Mass, is filled with opportunities to remind ourselves, our families, and our world of what we are truly preparing for at Christmas.
+This Tuesday we celebrate the wonderful Feast of the Immaculate Conception. The belief that Mary was free from sin from the first moment of her conception had been held by the Church for centuries before it was formally defined in 1854 by Pope Pius IX. The readings for this feast are particularly beautiful.
 
-Every Monday in one of our churches we have Advent Vespers and Benediction, a simple half-hour service which on a cold winter’s night can bring us a little of the light and warmth of the coming of Jesus as we recite the psalms and honour his presence in the Blessed Sacrament. Both our own St. Peter’s School and St. Bede’s each year put on beautiful Advent Services, which truly celebrate Advent, this great time of preparation, rather than pre-empting Christmas in advance.
+The first reading, Genesis 3:9-15.20, tells of the Fall: Adam eats from the forbidden tree and blames Eve, who in turn blames the serpent. This looks forward to Mary crushing the serpent, the symbol of evil. In the second reading, Ephesians 1:3-6.11-12, Paul praises God, the Father of Our Lord Jesus Christ, who blessed us and chose us in Christ before the world was made to be holy, spotless and to live in his presence. Mary was the first to experience this. It is a beautiful canticle.
 
-On the Fourth Sunday of Advent we have a very special SJSP Nativity at SJ’s at 3pm for both children and adults alike, with music specially composed by Simon Cox, with a few lyrics from me – and everyone is welcome into the hall afterwards where there may well be a very special visitor. The Sunday Mass timetable continues each weekend – with the Christmas Fayre at SP’s next Sunday, and a Christmas brunch at SJ’s on the 13th.
+The Gospel is the Annunciation to Mary by Gabriel (Luke 1:26-38). Mary's commitment to the will of God is unparalleled: “I am the handmaid of the Lord,” said Mary, “let what you have said be done to me.” Let us pray for such commitment to God ourselves, especially during Advent, and, through Mary's intercession, for many people throughout the world to commit themselves to working for God and his Church.
 
-And then with all these moments of grace we will hopefully be ready to truly celebrate our wonderful Christmas Masses: 6pm at SJ’s and 8pm, preceded by Carols and Readings, at SP’s on Christmas Eve, and 9:15am at SJ’s and 10:30am at SP’s on Christmas Day, after which I’ll pop up to Stella Matutina and celebrate a Mass for the nuns and residents there. Let’s make Advent a wonderful time of grace and preparation – spiritual, and yes material, and let’s look forward to a Blessed Christmas and a Happy New Year.
+Father Peter also shares Pope Francis's prayer for this feast:
 
-> Lord Jesus, Master of both light and darkness, send your Holy Spirit upon our preparations. Quiet our busy minds and anxious hearts so we can hear your voice. Help us walk in hope and watch for your coming with joy. Come, Lord Jesus. Amen.
-
----
-
-## First Week of the Month at SJSP’s
-
-Please join us for these wonderful liturgies!
-
-- Monday 30th November: Evening Prayer and Benediction at St. Peter’s at 7pm
-
-- Wednesday 2nd December: Mass at Saltcotes Cemetery at 10am.
-
-- Friday 4th December: First Friday Mass & Anointing of the Sick at St. Joseph’s at 2pm, followed by Refreshments in the Parish Hall.
-
----
-
-## Month of the Holy Souls
-
-November is the Month of the Holy Souls: your November Lists can be placed in the box on the sanctuary to be remembered in these last few days of the month.
+> O Mary Immaculate, we gather around you once again. The more we go on in life the more our gratitude to God increases for giving to us as a mother, we that are sinners, You, who are the Immaculate. Among all human beings, you are the only one preserved from sin, as the mother of Jesus Lamb of God who takes away the sin of the world. We thank you, Immaculate Mother, for reminding us that, by the love of Jesus Christ, we are no longer slaves to sin, but free, free to love, to love each other, to help each other as brothers, even if different from us. Thank you for encouraging us with your candour not to be ashamed of good, but of evil; help us to keep the evil one away from us, who with deceit draws us to himself, into the coils of death; give us the sweet memory that we are children of God, the Father of immense goodness, the eternal source of life, beauty and love. Amen.
 
 ---
 
 ## Advent Vespers
 
-Every Monday of Advent at 7pm in one of our churches. Please make some time for spiritual preparation for Christmas.
+Advent Vespers for the vigil of the Immaculate Conception: **Monday 7th December at 7pm at St. Joseph’s.** Please make some time for spiritual preparation for Christmas.
 
 ---
 
-## Cleaning St. Joseph’s
+## Christmas Clean at St Joseph’s
 
-There will be a meeting in the Presbytery this Wednesday at 6pm (with sherry, FrP) for anyone willing to help start a cleaning group for the church, beginning with a thorough Christmas clean. All welcome.
+Many thanks to those who came along on Wednesday night to discuss cleaning St Joseph’s. There will be a **Big Christmas Clean** on **Monday 21st December at 10:30am**. Everyone is welcome to help get the church ready for Christmas. Bring your own marigolds and any useful cleaning supplies. Tea and mince pies will be provided.
 
 ---
 
-## Confirmation
+## Christmas Service Posters
 
-The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr. Peter at Masses.
+Please take a Christmas poster with Mass Times for our Christmas Services, and display it or pass it to a neighbour.
 
 ---
 
@@ -64,23 +46,21 @@ As Advent approaches the Statue of the Travelling Holy Family on the journey to 
 
 ---
 
-## Advent Booklets and Christmas Items
-
-'Walk with me in Advent' booklets are available to buy at the back of Church or from the Repository at £1.50. Religious Christmas Cards, Advent Candles & Nativity scenes are now available.
-
----
-
 ## Christmas Fair at St. Peter’s
 
-Sunday 6th December at St. Peter’s after 10:30am Mass. Everyone is welcome for stalls, refreshments and games.
+This Sunday, **6th December**, after the 10:30am Mass at St Peter’s. Everyone is welcome for stalls, refreshments and games.
 
 ---
 
 ## Annual Christmas Brunch
 
-Annual Christmas Brunch – Sunday 13th December
+Please join us for our annual Christmas brunch (or late breakfast) on **Sunday 13th December at 1pm** in St Joseph’s Hall. Come along for festive food, good company and Christmas cheer. A sign-up sheet is available at the back of church.
 
-Please join us for our annual Christmas brunch or late breakfast on Sunday 13th December at 1pm in St Joseph’s Hall. Come along and enjoy some festive food, good company and Christmas cheer! A sign-up sheet is available at the back of church. See you there!
+---
+
+## Confirmation
+
+The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr Peter at Masses.
 
 ---
 
@@ -92,23 +72,23 @@ During the weeks leading up to Christmas, any extra Food Bank offerings, perhaps
 
 ## “Christmas Farm”
 
-A new musical nativity for children and other animals, Sunday 20th December at 3pm at St. Joseph’s. Refreshments in the hall and a special visitor will follow.
+A new musical nativity for children and other animals on **Sunday 20th December at 3pm at St Joseph’s**. Everyone is welcome. Refreshments in the hall and a special visitor will follow.
 
 ---
 
 ## Collection Count
 
-for October: with grateful thanks
+For November, with grateful thanks:
 
-Gift Aid £395 Non Gift Aid £1463:08 SO £2973
+Gift Aid £439.25; non-Gift Aid £1,290.84; standing orders £3,283.
 
-St. Joseph’s Care £241:01
+St Joseph’s Care £199.84.
 
 ---
 
 ## Please Pray
 
-Please pray for all who have died recently, especially Jim Baker, Eren Wright, John Harbottle, Keith Oglesby and Lena Beesley, and those whose anniversaries occur about this time: Frederick Dronsfield, Kathryn Bennett, Jean Challoner, John Joseph Le Saint, Eric Wormleighton, Alan Bealey, Maureen Hydes, John Cross, Fr. Billy Bootle, Sr. Mary Lalor, Pat Metcalfe, Stuart Peacock, Helena McClurg and Barbara Brandford.
+Please pray for all who have died recently, especially Jim Baker and Rita Nixon, and for those whose anniversaries occur about this time: Eileen Draper, Jenny Milner, James Murphy, Kathryn Bennett, Hugh Patrick Ghee, Joy Warwick, Cecilia Duckworth, Laura Szulc, Thelma Gallagher and Kathleen Cooper.
 
 ---
 
@@ -120,13 +100,13 @@ CHILDREN’S LITURGY at Sunday Morning Mass!
 
 ## Coffee & Bacon Butties
 
-COFFEE & BACON BUTTIES after 9.15am Mass this week. (Mince pies coming soon. FrP)
+COFFEE & BACON BUTTIES after 9.15am Mass this week. (But no Brandy Butter. Yet.. FrP)
 
 ---
 
 ## St Joseph's Care
 
-Do you know anyone in our community who needs a little more support, a friendly visit, or Holy Communion at home? Please let St. Joseph’s Care Visiting Team know by emailing or phoning the parish using the contact details in this week's [bulletin](/bulletins/).
+Do you know anyone in our community who needs a little more support, a friendly visit or Holy Communion at home? Please let St Joseph’s Care Visiting Team know by emailing or phoning the parish using the contact details in this week's [bulletin](/bulletins/).
 
 ---
 
@@ -156,13 +136,13 @@ every Thursday after 10am Mass in Church, for this beautiful prayer. All welcome
 
 ## Rotas
 
-Rotas for weekend 5th - 6th December
+Rotas for weekend 12th - 13th December
 
-Readers Sat 6pm: Mary Wren-Hilton 9.15am: Peter Benning
+Readers Sat 6pm: Edwina Gillett 9.15am: Wanda Kruszynska
 
-Meet and Greet Sat 6pm: M & D Ghee
+Meet and Greet Sat 6pm: Sheila and Paul
 
-9.15am: M Skene and M Lehman Euch. Minister: Wanda
+9.15am: T. Cookson and M.Golightly Euch. Minister: Nik
 
 ---
 
