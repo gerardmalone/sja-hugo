@@ -2,35 +2,27 @@
 title: "News"
 draft: false
 ---
-## Second Sunday of Advent — Sunday 6th December 2026
+## Third Sunday of Advent — Sunday 13th December 2026
 
 ## Catholic Voice
 
 Latest copy (November) can be found [by clicking this link](https://issuu.com/cathcom/docs/lancaster_voice_november_2026).
 
-## Message from Father Peter
-
-This Tuesday we celebrate the wonderful Feast of the Immaculate Conception. The belief that Mary was free from sin from the first moment of her conception had been held by the Church for centuries before it was formally defined in 1854 by Pope Pius IX. The readings for this feast are particularly beautiful.
-
-The first reading, Genesis 3:9-15.20, tells of the Fall: Adam eats from the forbidden tree and blames Eve, who in turn blames the serpent. This looks forward to Mary crushing the serpent, the symbol of evil. In the second reading, Ephesians 1:3-6.11-12, Paul praises God, the Father of Our Lord Jesus Christ, who blessed us and chose us in Christ before the world was made to be holy, spotless and to live in his presence. Mary was the first to experience this. It is a beautiful canticle.
-
-The Gospel is the Annunciation to Mary by Gabriel (Luke 1:26-38). Mary's commitment to the will of God is unparalleled: “I am the handmaid of the Lord,” said Mary, “let what you have said be done to me.” Let us pray for such commitment to God ourselves, especially during Advent, and, through Mary's intercession, for many people throughout the world to commit themselves to working for God and his Church.
-
-Father Peter also shares Pope Francis's prayer for this feast:
-
-> O Mary Immaculate, we gather around you once again. The more we go on in life the more our gratitude to God increases for giving to us as a mother, we that are sinners, You, who are the Immaculate. Among all human beings, you are the only one preserved from sin, as the mother of Jesus Lamb of God who takes away the sin of the world. We thank you, Immaculate Mother, for reminding us that, by the love of Jesus Christ, we are no longer slaves to sin, but free, free to love, to love each other, to help each other as brothers, even if different from us. Thank you for encouraging us with your candour not to be ashamed of good, but of evil; help us to keep the evil one away from us, who with deceit draws us to himself, into the coils of death; give us the sweet memory that we are children of God, the Father of immense goodness, the eternal source of life, beauty and love. Amen.
-
----
-
 ## Advent Vespers
 
-Advent Vespers for the vigil of the Immaculate Conception: **Monday 7th December at 7pm at St. Joseph’s.** Please make some time for spiritual preparation for Christmas.
+Advent Vespers: **Monday 14th December at 7pm at St Peter’s.** Please make some time for spiritual preparation for Christmas.
 
 ---
 
 ## Christmas Clean at St Joseph’s
 
-Many thanks to those who came along on Wednesday night to discuss cleaning St Joseph’s. There will be a **Big Christmas Clean** on **Monday 21st December at 10:30am**. Everyone is welcome to help get the church ready for Christmas. Bring your own marigolds and any useful cleaning supplies. Tea and mince pies will be provided.
+The **Big Christmas Clean** is on **Monday 21st December at 10:30am** at St Joseph’s. Everyone is welcome to help get the church ready for Christmas. Bring your own marigolds and any useful cleaning supplies. Tea and mince pies will be provided.
+
+---
+
+## Christmas Flowers at St Joseph’s
+
+To help make a Christmas display, you are invited to donate **potted poinsettias or cyclamens** in memory of loved ones or as a prayer for someone or a family. Labels for the plants are available at the back of church. Please bring plants to the church or presbytery on the weekend of **19th/20th December**, or during the week leading up to Christmas. Many thanks in anticipation.
 
 ---
 
@@ -40,39 +32,41 @@ Please take a Christmas poster with Mass Times for our Christmas Services, and d
 
 ---
 
+## Christmas Farm: A Musical Nativity
+
+Next Sunday, **20th December at 3pm at St Joseph’s**. Everyone is welcome. Refreshments will follow.
+
+---
+
+## Christmas Masses
+
+**Christmas Eve, Thursday 24th December**
+
+- St Joseph’s, 6pm: Children’s Mass of Christmas. Children and adults are invited to come dressed as a character from the Christmas story.
+- St Peter’s, 8pm: Candlelit Mass of Christmas, with carols and readings from 7:30pm.
+
+**Christmas Day, Friday 25th December**
+
+- St Joseph’s, 9:15am: Christmas morning Mass.
+- St Peter’s, 10:30am: Christmas morning Mass.
+
+---
+
 ## The Advent Posada
 
 As Advent approaches the Statue of the Travelling Holy Family on the journey to Bethlehem is again journeying around the Parish. As we all travel through life, unite us in your love and help us to draw comfort and strength from one another and to grow in love and grace. Through Christ our Lord, Amen.
 
 ---
 
-## Christmas Fair at St. Peter’s
-
-This Sunday, **6th December**, after the 10:30am Mass at St Peter’s. Everyone is welcome for stalls, refreshments and games.
-
----
-
-## Annual Christmas Brunch
-
-Please join us for our annual Christmas brunch (or late breakfast) on **Sunday 13th December at 1pm** in St Joseph’s Hall. Come along for festive food, good company and Christmas cheer. A sign-up sheet is available at the back of church.
-
----
-
 ## Confirmation
 
-The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr Peter at Masses.
+The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr Peter at Masses. First Communion forms will be available at Masses after Christmas.
 
 ---
 
 ## The Food Bank
 
 During the weeks leading up to Christmas, any extra Food Bank offerings, perhaps including some children’s Christmas treats, would be much appreciated.
-
----
-
-## “Christmas Farm”
-
-A new musical nativity for children and other animals on **Sunday 20th December at 3pm at St Joseph’s**. Everyone is welcome. Refreshments in the hall and a special visitor will follow.
 
 ---
 
@@ -88,7 +82,7 @@ St Joseph’s Care £199.84.
 
 ## Please Pray
 
-Please pray for all who have died recently, especially Jim Baker and Rita Nixon, and for those whose anniversaries occur about this time: Eileen Draper, Jenny Milner, James Murphy, Kathryn Bennett, Hugh Patrick Ghee, Joy Warwick, Cecilia Duckworth, Laura Szulc, Thelma Gallagher and Kathleen Cooper.
+Please pray for all who have died recently, especially Sister Paschal and James Sweeney, and for those whose anniversaries occur about this time: Brian Connolly, Eileen Robson, Ian Housby, Patricia Heffey, Mary Davies, Ivy Cunliffe, Theresa Green, Paula Brady, Christopher Norman, Terry Jones and Margaret Anne Smith.
 
 ---
 
@@ -136,13 +130,13 @@ every Thursday after 10am Mass in Church, for this beautiful prayer. All welcome
 
 ## Rotas
 
-Rotas for weekend 12th - 13th December
+Rotas for weekend 19th - 20th December
 
-Readers Sat 6pm: Edwina Gillett 9.15am: Wanda Kruszynska
+Readers Sat 6pm: Ellie Sullivan 9.15am: Rosemary Page
 
-Meet and Greet Sat 6pm: Sheila and Paul
+Meet and Greet Sat 6pm: P. Huskinson and D Warwick
 
-9.15am: T. Cookson and M.Golightly Euch. Minister: Nik
+9.15am: W. Doyle Euch. Minister: Dean
 
 ---
 

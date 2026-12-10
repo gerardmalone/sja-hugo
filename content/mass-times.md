@@ -8,40 +8,6 @@ aliases:
 
 ## Feasts and Intentions this week
 
-### Weekend: Second Sunday of Advent 'B'
-
-**Saturday 5th**  
-6pm — St. Joseph’s  
-Mass: In Memory of Mark William Pollard
-
-**Sunday 6th**  
-9:15am — St. Joseph’s  
-Mass: People of the Parishes  
-10:30am — St. Peter’s  
-Mass: Vera McLaughlin 100th Birthday Remembrance
-
----
-
-**Monday 7th**  
-9am — St. Peter’s  
-Mass: Barbara Waring followed by Exposition and Confessions till 10am  
-12:30pm — St. Joseph’s  
-Requiem Mass for Jim Baker  
-7pm — St. Joseph’s  
-Advent Vespers and Benediction
-
-**Tuesday 8th**  
-10am — St. Joseph’s  
-Mass: In Memory of Norman Barnes preceded by Exposition and Confessions till 9:55am
-
-**Wednesday 9th**  
-9am — No Mass today
-
-**Thursday 10th**  
-10am — No Mass today
-
----
-
 ### Weekend: Third Sunday of Advent 'B'
 
 **Saturday 12th**  
@@ -53,6 +19,60 @@ Mass: Josie and Kathleen
 Mass: People of the Parishes  
 10:30am — St. Peter’s  
 Mass: Ann Scott
+
+---
+
+**Monday 14th**  
+9am — St. Peter’s  
+Mass: John and Vera Wilson followed by Exposition and Confessions till 10am  
+7pm — St. Peter’s  
+Advent Vespers and Benediction
+
+**Tuesday 15th**  
+10am — St. Joseph’s  
+Mass: Bernadine Hrabak preceded by Exposition and Confessions till 9:55am
+
+**Wednesday 16th**  
+9am — St. Peter’s  
+Mass: Jo Tomlinson
+
+**Thursday 17th**  
+10am — St. Joseph’s  
+Mass: John Harbottle
+
+---
+
+### Weekend: Fourth Sunday of Advent 'B'
+
+**Saturday 19th**  
+6pm — St. Joseph’s  
+Mass: For the Health of Christina Hicks
+
+**Sunday 20th**  
+9:15am — St. Joseph’s  
+Mass: John and Marion Milligan  
+10:30am — St. Peter’s  
+Mass: People of the Parishes
+
+---
+
+## Christmas Masses
+
+### Christmas Eve: Thursday 24th December
+
+6pm — St. Joseph’s  
+Children’s Mass of Christmas
+
+8pm — St. Peter’s  
+Candlelit Mass of Christmas, with carols and readings from 7:30pm
+
+### Christmas Day: Friday 25th December
+
+9:15am — St. Joseph’s  
+Christmas Morning Mass
+
+10:30am — St. Peter’s  
+Christmas Morning Mass
 
 ---
 
