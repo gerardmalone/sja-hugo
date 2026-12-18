@@ -2,7 +2,7 @@
 title: "News"
 draft: false
 ---
-## Third Sunday of Advent — Sunday 13th December 2026
+## Fourth Sunday of Advent — Sunday 20th December 2026
 
 ## Catholic Voice
 
@@ -10,7 +10,7 @@ Latest copy (November) can be found [by clicking this link](https://issuu.com/ca
 
 ## Advent Vespers
 
-Advent Vespers: **Monday 14th December at 7pm at St Peter’s.** Please make some time for spiritual preparation for Christmas.
+Advent Vespers: **Monday 21st December at 7pm at St Joseph’s.** Please make some time for spiritual preparation for Christmas.
 
 ---
 
@@ -22,7 +22,7 @@ The **Big Christmas Clean** is on **Monday 21st December at 10:30am** at St Jose
 
 ## Christmas Flowers at St Joseph’s
 
-To help make a Christmas display, you are invited to donate **potted poinsettias or cyclamens** in memory of loved ones or as a prayer for someone or a family. Labels for the plants are available at the back of church. Please bring plants to the church or presbytery on the weekend of **19th/20th December**, or during the week leading up to Christmas. Many thanks in anticipation.
+To help make a Christmas display, you are invited to donate **potted poinsettias or cyclamens** in memory of loved ones or as a prayer for someone or a family. Labels for the plants are available at the back of church. Please bring plants to the church or presbytery this weekend, **19th/20th December**, or during the week leading up to Christmas. Many thanks in anticipation.
 
 ---
 
@@ -34,7 +34,7 @@ Please take a Christmas poster with Mass Times for our Christmas Services, and d
 
 ## Christmas Farm: A Musical Nativity
 
-Next Sunday, **20th December at 3pm at St Joseph’s**. Everyone is welcome. Refreshments will follow.
+This Sunday, **20th December at 3pm at St Joseph’s**. Everyone is welcome. Refreshments will follow.
 
 ---
 
@@ -47,26 +47,50 @@ Next Sunday, **20th December at 3pm at St Joseph’s**. Everyone is welcome. Ref
 
 **Christmas Day, Friday 25th December**
 
-- St Joseph’s, 9:15am: Christmas morning Mass.
-- St Peter’s, 10:30am: Christmas morning Mass.
+- St Joseph’s, 9:15am: Christmas Morning Mass.
+- St Peter’s, 10:30am: Christmas Morning Mass.
+- Stella Matutina, 12 noon: Mass for the People of the Parishes.
+
+---
+
+## SJSP Ukulele Orchestra
+
+The SJSP Ukulele Orchestra are playing at **The Taps in Lytham on Monday 21st December**. Come along after Vespers and join them.
 
 ---
 
 ## The Advent Posada
 
-As Advent approaches the Statue of the Travelling Holy Family on the journey to Bethlehem is again journeying around the Parish. As we all travel through life, unite us in your love and help us to draw comfort and strength from one another and to grow in love and grace. Through Christ our Lord, Amen.
+As Advent approaches, the statue of the Travelling Holy Family on the journey to Bethlehem is again travelling around the parish. As we all travel through life, unite us in your love, help us to draw comfort and strength from one another, and help us to grow in love and grace. Through Christ our Lord, Amen. A picture from one of its visits is at the back of church.
 
 ---
 
 ## Confirmation
 
-The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr Peter at Masses. First Communion forms will be available at Masses after Christmas.
+The Bishop will confer the Sacrament of Confirmation on candidates in Year 6 and above next February. Application forms are available from Fr Peter at Masses.
 
 ---
 
 ## The Food Bank
 
-During the weeks leading up to Christmas, any extra Food Bank offerings, perhaps including some children’s Christmas treats, would be much appreciated.
+All food donations are gratefully accepted, with special thanks for the wonderful Christmas response.
+
+---
+
+## A Last Minute Advent Prayer
+
+> Lord Jesus,  
+> Master of both the light and the darkness,  
+> send your Holy Spirit upon our preparations for Christmas.  
+> We who have so much to do  
+> and seek quiet spaces to hear your voice each day,  
+> We who are anxious over many things  
+> look forward to your coming among us.  
+> We who are blessed in so many ways  
+> long for the complete joy of your kingdom.  
+> We whose hearts are heavy seek the joy of your presence.  
+> We are your people, walking in darkness, yet seeking the light.  
+> To you we say, “Come Lord Jesus!” Amen.  
 
 ---
 
@@ -82,7 +106,7 @@ St Joseph’s Care £199.84.
 
 ## Please Pray
 
-Please pray for all who have died recently, especially Sister Paschal and James Sweeney, and for those whose anniversaries occur about this time: Brian Connolly, Eileen Robson, Ian Housby, Patricia Heffey, Mary Davies, Ivy Cunliffe, Theresa Green, Paula Brady, Christopher Norman, Terry Jones and Margaret Anne Smith.
+Please pray for all who have died recently: Damian Crean, Hannah Barnes, Eren Wright, Christine McConnon, Steve Garnett and Mary Gillett; and for those whose anniversaries occur about this time: Christopher Norman, Terry Jones, Margaret Anne Smith, Richard Cross, Audrey McSherry, Kate Golightly, Thomas Shaw, William Morgan, Margaret Bridges and Richard Euryn.
 
 ---
 
@@ -94,7 +118,7 @@ CHILDREN’S LITURGY at Sunday Morning Mass!
 
 ## Coffee & Bacon Butties
 
-COFFEE & BACON BUTTIES after 9.15am Mass this week. (But no Brandy Butter. Yet.. FrP)
+COFFEE & BACON BUTTIES after 9.15am Mass this week. (Any crackers? FrP)
 
 ---
 
@@ -130,13 +154,13 @@ every Thursday after 10am Mass in Church, for this beautiful prayer. All welcome
 
 ## Rotas
 
-Rotas for weekend 19th - 20th December
+Rotas for weekend 26th – 27th December
 
-Readers Sat 6pm: Ellie Sullivan 9.15am: Rosemary Page
+Readers Sat 6pm: David Warwick 9.15am: James Wormleighton
 
-Meet and Greet Sat 6pm: P. Huskinson and D Warwick
+Meet and Greet Sat 6pm: C. O’Neill and Stephanie Gilluly
 
-9.15am: W. Doyle Euch. Minister: Dean
+9.15am: P Benning and M Herron Euch. Minister: Wanda
 
 ---
 

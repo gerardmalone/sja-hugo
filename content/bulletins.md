@@ -13,6 +13,9 @@ Please note that if you send information for the weekly bulletin via e-mail ([sj
 
 All bulletin queries should be directed to **Fr. Peter**. If there is a limited amount of space, notices may have to be abbreviated. Wherever possible a notice will be published in full. Notices can only be included up to a maximum of **3 weeks**.
 
+**Fourth Sunday of Advent**  
+[20th December 2026](/bulletins/Bulletin201226.pdf)  
+
 **Third Sunday of Advent**  
 [13th December 2026](/bulletins/Bulletin131226.pdf)  
 
@@ -24,6 +27,3 @@ All bulletin queries should be directed to **Fr. Peter**. If there is a limited 
 
 **Our Lord Jesus Christ, King of the Universe**  
 [22nd November 2026](/bulletins/Bulletin221126.pdf)  
-
-**Thirty-Third Sunday in Ordinary Time**  
-[15th November 2026](/bulletins/Bulletin151126.pdf)  

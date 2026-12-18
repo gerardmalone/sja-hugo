@@ -8,40 +8,6 @@ aliases:
 
 ## Feasts and Intentions this week
 
-### Weekend: Third Sunday of Advent 'B'
-
-**Saturday 12th**  
-6pm — St. Joseph’s  
-Mass: Josie and Kathleen
-
-**Sunday 13th**  
-9:15am — St. Joseph’s  
-Mass: People of the Parishes  
-10:30am — St. Peter’s  
-Mass: Ann Scott
-
----
-
-**Monday 14th**  
-9am — St. Peter’s  
-Mass: John and Vera Wilson followed by Exposition and Confessions till 10am  
-7pm — St. Peter’s  
-Advent Vespers and Benediction
-
-**Tuesday 15th**  
-10am — St. Joseph’s  
-Mass: Bernadine Hrabak preceded by Exposition and Confessions till 9:55am
-
-**Wednesday 16th**  
-9am — St. Peter’s  
-Mass: Jo Tomlinson
-
-**Thursday 17th**  
-10am — St. Joseph’s  
-Mass: John Harbottle
-
----
-
 ### Weekend: Fourth Sunday of Advent 'B'
 
 **Saturday 19th**  
@@ -50,29 +16,61 @@ Mass: For the Health of Christina Hicks
 
 **Sunday 20th**  
 9:15am — St. Joseph’s  
-Mass: John and Marion Milligan  
+Mass: 30th Wedding Anniversary Karolina and Andrew Cox  
 10:30am — St. Peter’s  
 Mass: People of the Parishes
 
 ---
 
-## Christmas Masses
+**Monday 21st**  
+9am — St. Peter’s  
+Mass: Claire Farrell followed by Exposition and Confessions till 10am  
+7pm — St. Joseph’s  
+Advent Vespers and Benediction
 
-### Christmas Eve: Thursday 24th December
+**Tuesday 22nd**  
+10am — St. Joseph’s  
+Mass: Ted Hudson preceded by Exposition and Confessions till 9:55am
 
+**Wednesday 23rd**  
+9am — St. Peter’s  
+Mass: Mr and Mrs J Matthews
+
+**Thursday 24th**  
+10am — St. Joseph’s  
+Mass: Special Intention
+
+---
+
+## Christmas Masses: The Nativity of Our Lord
+
+**Christmas Eve: Thursday 24th December**  
 6pm — St. Joseph’s  
-Children’s Mass of Christmas
-
+Children’s Mass of Christmas; intention: Kate Golightly  
 8pm — St. Peter’s  
-Candlelit Mass of Christmas, with carols and readings from 7:30pm
+Candlelit Mass of Christmas; intention: Mary Chesworth. Carols and readings from 7:30pm.
 
-### Christmas Day: Friday 25th December
-
+**Christmas Day: Friday 25th December**  
 9:15am — St. Joseph’s  
-Christmas Morning Mass
-
+Christmas Morning Mass; intention: Robert Cookson  
 10:30am — St. Peter’s  
-Christmas Morning Mass
+Christmas Morning Mass; intention: Josephine Fleming  
+12 noon — Stella Matutina  
+Mass for the People of the Parishes
+
+---
+
+### Weekend: Feast of the Holy Family
+
+**Saturday 26th**  
+6pm — St. Joseph’s  
+Mass: People of the Parishes
+
+**Sunday 27th**  
+9:15am — St. Joseph’s  
+Mass: Alan Hesketh; William George Morgan  
+10:30am — St. Peter’s  
+Mass: Tom and Maria Hindley
 
 ---
 
