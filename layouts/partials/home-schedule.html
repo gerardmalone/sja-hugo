@@ -1,5 +1,5 @@
 {{ $winter := site.Params.christmas }}
-{{ $times := cond $winter site.Data.home_schedule.christmas site.Data.home_schedule.regular }}
+{{ $times := cond $winter hugo.Data.home_schedule.christmas hugo.Data.home_schedule.regular }}
 {{/* Weekly headings can include a subtitle or use an explicit ID. */}}
 {{ $link := relURL "feasts-intentions/" }}
 {{ with site.GetPage "/mass-times" }}

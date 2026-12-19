@@ -3,7 +3,7 @@ command = "hugo --gc --minify"
 publish = "public"
 
 [build.environment]
-HUGO_VERSION = "0.128.0"
+HUGO_VERSION = "0.172.4"
 HUGO_ENV = "production"
 HUGO_EXTENDED = "true"
 NODE_VERSION = "22"
@@ -17,7 +17,7 @@ GO_VERSION = "1.23"
     Content-Security-Policy = """\
       default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; \
       form-action 'self' https://st-josephsansdell.us10.list-manage.com; \
-      script-src 'self' 'sha256-KP99oEZNOgQ0N+hdpDdDC+1ebebaE/sLrxa4+V/k1es=' https://*.googletagmanager.com; \
+      script-src 'self' 'sha256-YpibIk7p2CqQGjvDt+C9lIGH/orlVOBYw+pOlxhRQBM=' https://*.googletagmanager.com; \
       style-src 'self' 'unsafe-inline'; font-src 'self'; \
       img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; \
       connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; \
