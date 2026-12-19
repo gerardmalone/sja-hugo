@@ -1,0 +1,18 @@
+# Homepage summary only. Keep in sync with content/mass-times.md.
+christmas:
+  - day: Christmas Eve
+    time: 6 pm
+    mass: Children’s Mass
+  - day: Christmas Day
+    time: 9.15 am
+    mass: Christmas morning Mass
+regular:
+  - day: Saturday
+    mass: Vigil Mass
+    time: 6 pm
+  - day: Sunday
+    mass: Mass with Children’s Liturgy
+    time: 9.15 am
+  - day: Tuesday & Thursday
+    mass: Weekday Mass
+    time: 10 am

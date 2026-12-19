@@ -1,0 +1,26 @@
+{{ $winter := site.Params.christmas }}
+{{ $times := cond $winter site.Data.home_schedule.christmas site.Data.home_schedule.regular }}
+{{/* Weekly headings can include a subtitle or use an explicit ID. */}}
+{{ $link := relURL "feasts-intentions/" }}
+{{ with site.GetPage "/mass-times" }}
+  {{ $link = .RelPermalink }}
+  {{ $prefix := cond $winter "christmas-masses" "normal-mass-times" }}
+  {{ range findRE (printf `<h[1-6] [^>]*id="%s[^"]*"` $prefix) .Content 1 }}
+    {{ $link = printf "%s#%s" $link (replaceRE `^.*id="([^"]+)"$` "$1" .) }}
+  {{ end }}
+{{ end }}
+<div class="services" id="services">
+  <div class="service-title">
+    <p class="caption">St Joseph’s · Ansdell</p>
+    <h2>{{ if $winter }}Christmas Masses{{ else }}Usual Mass times{{ end }}</h2>
+  </div>
+  <dl>
+    {{ range $times }}
+      <div>
+        <dt>{{ .day }}<small>{{ .mass }}</small></dt>
+        <dd>{{ .time }}</dd>
+      </div>
+    {{ end }}
+  </dl>
+  <a class="text-link" href="{{ $link }}">{{ if $winter }}Masses at both churches{{ else }}Full timetable &amp; confession{{ end }} <span aria-hidden="true">→</span></a>
+</div>

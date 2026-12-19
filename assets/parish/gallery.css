@@ -1,0 +1,56 @@
+/* Our church */
+.more { padding-block: clamp(3rem,5vw,5rem) clamp(4rem,6vw,6rem); }
+.more .home-photo-collection { padding: 0; }
+.more h2 { margin: 0; }
+.more summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 0; list-style: none; line-height: 1.35; font-weight: 510; color: var(--ink); }
+.more summary:after { content: ""; flex: none; width: 15px; height: 15px; background: linear-gradient(var(--accent),var(--accent)) center/1.4px 100% no-repeat,linear-gradient(var(--accent),var(--accent)) center/100% 1.4px no-repeat; }
+.more summary::-webkit-details-marker { display: none; }
+.more { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 28px; }
+.more .home-photos { grid-column: 1 / -1; }
+.more .home-photo-collections { --gap: clamp(12px,2vw,28px); display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: var(--gap); container-type: inline-size; }
+.more .home-photo-collection { border: 0; min-width: 0; }
+.more .home-photo-collection summary { padding: 0 0 14px; display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--rule); gap: 18px 5px; }
+.more .home-photo-collection img.thumb { width: 100%; height: auto; grid-column: 1 / -1; aspect-ratio: 1.34; object-fit: cover; object-position: center 39%; }
+.more .home-photo-collection:first-child .thumb { object-position: center top; }
+.more > details summary { font-size: 15px; color: var(--accent); padding: 7px 0; border-bottom: 1px solid var(--fine); }
+
+@media (max-width:760px) {
+  .more { padding-block: 38px 44px; }
+  .more summary { padding: 15px 0; font-size: 15px; }
+  .more { gap: 18px 6px; }
+  .more > details summary { font-size: 13.5px; gap: 8px; padding: 4px 0; }
+  .more .home-photo-collections { display: block; }
+  .more .home-photo-collection summary { grid-template-columns: 94px 1fr auto; gap: 15px; padding: 13px 0; }
+  .more .home-photo-collection img.thumb { grid-column: auto; }
+  .more .home-photo-collection:first-child summary { border-top: 1px solid var(--rule); }
+}
+.more details[open] > summary:after { background-size: 0 0,100% 1.4px; }
+.more > details[open] { grid-column: 1 / -1; min-width: 0; }
+.more > details[open] summary { width: fit-content; margin: 0 0 1em auto; }
+.more summary:hover { text-decoration: underline; text-underline-offset: .2em; }
+.more .home-photo-collection__copy { padding-top: 1rem; }
+.more .home-photo-grid { grid-template-columns: repeat(auto-fill,minmax(min(180px,100%),1fr)); }
+
+/* On wide screens keep the four covers in place and open the photos across the row. */
+@media (min-width:761px) {
+  .more .home-photo-collection summary { align-items: center; }
+  @supports (width:100cqi) {
+    .more .home-photo-collection:nth-child(2) { --offset: 1; }
+    .more .home-photo-collection:nth-child(3) { --offset: 2; }
+    .more .home-photo-collection:nth-child(4) { --offset: 3; }
+    .more .home-photo-collection__copy, .more .home-photo-grid {
+      width: 100cqi;
+      margin-inline-start: calc(-1 * var(--offset,0) * (100% + var(--gap)));
+    }
+  }
+}
+
+@media (max-width:760px) {
+  .more .home-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); padding-bottom: 1.25rem; }
+}
+
+@media (max-width:370px) {
+  .more { grid-template-columns: 1fr; gap: 10px; }
+  .more > details summary { width: fit-content; }
+  .more .home-photo-collection summary { grid-template-columns: 74px 1fr auto; gap: 9px; }
+}

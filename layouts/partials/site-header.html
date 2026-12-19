@@ -1,41 +1,19 @@
-{{ $current := replaceRE "/$" "" .RelPermalink }}
-<header class="site-header">
-  <div class="site-frame">
-    <div class="site-header__bar">
-      <a class="brand" href="{{ .Site.Home.RelPermalink }}">
-        <span class="brand__mark">
-          <img src="{{ relURL "images/St-Josephs-New-Circle-Logo-HD-Colour1.png" }}" alt="" width="128" height="128" fetchpriority="high" decoding="async">
-        </span>
-        <span class="brand__copy">
-          <span class="brand__eyebrow">Roman Catholic Parish</span>
-          <span class="brand__title">St Joseph's Church, Ansdell</span>
-        </span>
-      </a>
-
-      <button
-        class="nav-toggle"
-        type="button"
-        data-nav-toggle
-        aria-expanded="false"
-        aria-controls="site-menu"
-        aria-label="Toggle navigation"
-      >
-        <span class="nav-toggle__label">Menu</span>
-        <span class="nav-toggle__lines" aria-hidden="true"></span>
-      </button>
-
-      <nav id="site-menu" class="site-nav" data-site-nav aria-label="Main navigation">
-        <ul class="site-nav__list">
-          {{ range .Site.Menus.main }}
-            {{ $target := replaceRE "/$" "" (relLangURL .URL) }}
-            <li>
-              <a href="{{ .URL }}"{{ if eq $current $target }} aria-current="page" class="is-active"{{ end }}>
-                {{ .Name }}
-              </a>
-            </li>
-          {{ end }}
-        </ul>
-      </nav>
-    </div>
+<header class="parish-head">
+  <div class="measure">
+    <a class="signature" href="{{ site.Home.RelPermalink }}" aria-label="St Joseph’s, Ansdell home">
+      <img src="{{ relURL "images/St-Josephs-New-Circle-Logo-HD-Colour1.png" }}" alt="" width="128" height="128" fetchpriority="high" decoding="async">
+      <span>St Joseph’s<small>Roman Catholic Church · Ansdell</small></span>
+    </a>
+    <button type="button" class="menu-trigger" data-nav-toggle aria-expanded="false" aria-controls="parish-menu">Menu</button>
+    <nav id="parish-menu" data-site-nav aria-label="Main navigation">
+      {{ $current := .RelPermalink }}
+      {{ range site.Menus.main }}
+        {{ $url := lower .URL }}
+        {{ if ne $url "/" }}
+          <a href="{{ $url }}"{{ if eq $current $url }} aria-current="page"{{ end }}>{{ replace .Name "St Josephs Care" "St Joseph’s Care" }}</a>
+        {{ end }}
+      {{ end }}
+    </nav>
   </div>
 </header>
+<noscript><style>.parish-head .menu-trigger {display:none} .parish-head #parish-menu {display:flex}</style></noscript>

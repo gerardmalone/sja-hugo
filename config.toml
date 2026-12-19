@@ -5,7 +5,13 @@ languageCode = "en-us"
 theme = "ananke"
 
 [module]
-# optional: set hugoVersion, etc.
+# Let Hugo crop the original parish photos for the homepage.
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/images/gallery"
+    target = "assets/gallery"
 
 [services]
   [services.googleAnalytics]
@@ -13,6 +19,8 @@ theme = "ananke"
 
 
 [params]
+# Christmas 2026 homepage and colours. Set to false for the year-round site.
+christmas = true
 text_color = "mid-gray"
 author = ""
 favicon = ""

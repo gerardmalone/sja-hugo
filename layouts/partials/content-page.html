@@ -1,7 +1,13 @@
-<section class="site-frame content-shell">
-  <article class="content-card">
-    <div class="page-prose">
-      {{ .Content }}
-    </div>
+<header class="rd-page-header">
+  <div class="rd-frame"><h1>{{ .Title }}</h1></div>
+</header>
+<div class="rd-frame rd-content-grid">
+  <article class="page-prose">
+    {{ .Content }}
   </article>
-</section>
+  <aside aria-label="Parish links">
+    <a href="{{ relURL "feasts-intentions/" }}">Mass times</a>
+    <a href="{{ relURL "bulletins/" }}">Parish bulletins</a>
+    <a href="{{ relURL "find-us/" }}">Find us</a>
+  </aside>
+</div>

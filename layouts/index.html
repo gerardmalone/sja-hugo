@@ -1,14 +1,98 @@
 {{ define "main" }}
-  <section class="site-frame section-block section-block--story">
-    <article class="content-card content-card--story">
-      <header class="home-welcome">
-        <p class="section-kicker">Welcome</p>
-        <h1 class="home-welcome__title">Welcome to St Joseph's Church, Ansdell</h1>
-        <p class="home-welcome__lede">Weekly parish news, Mass times, bulletins, and essential contact details, gathered in one place for parishioners and visitors.</p>
-      </header>
-      <div class="page-prose page-prose--home">
-        {{ .Content }}
+  {{ $winter := site.Params.christmas }}
+  {{ $image := resources.Get (cond $winter "gallery/two/IMG_0051.jpg" "gallery/four/Church-Easter-1.jpg") }}
+  {{ $arch := $image }}
+  {{ if $winter }}
+    {{ $arch = $image.Fill "950x1170 Center webp q84" }}
+  {{ end }}
+  <section class="cloister-cover">
+    <div class="measure">
+      <div class="arch">
+        <img src="{{ $arch.RelPermalink }}" width="{{ $arch.Width }}" height="{{ $arch.Height }}" alt="{{ if $winter }}The congregation gathered in St Joseph’s{{ else }}The central aisle leading to the altar at St Joseph’s{{ end }}" fetchpriority="high">
       </div>
-    </article>
+      <div class="welcome">
+        {{ if $winter }}
+          <p class="caption">24 &amp; 25 December 2026</p>
+        {{ else }}
+          <div class="ornament" aria-hidden="true">
+            <svg viewBox="0 0 20 28" width="16" height="23" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M10 1v26M1 9h18"/>
+            </svg>
+          </div>
+        {{ end }}
+        <h1>{{ if $winter }}Join us for <em>Christmas</em>{{ else }}Join us <em>for Mass</em>{{ end }}</h1>
+        {{ partial "home-schedule.html" . }}
+      </div>
+    </div>
+  </section>
+  {{ if $winter }}
+    {{ partial "christmas-visit.html" . }}
+  {{ else }}
+    <div class="address-line">
+      <div class="measure">
+        <a href="{{ relURL "find-us/" }}">
+          <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+          </svg>
+          16 Woodlands Road, Ansdell, FY8 4EP <span aria-hidden="true">↗</span></a>
+        <a href="tel:01253737037">
+          <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 3h4l1 5-2.5 2a15 15 0 0 0 6.5 6.5l2-2.5 5 1v4q0 3-5 1A22 22 0 0 1 4 8Q2 3 5 3Z"/>
+          </svg>
+          01253 737037</a>
+        <a href="{{ relURL "bulletins/" }}">
+          <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 3h11l4 4v14H5ZM15 3v5h5M8 12h9M8 16h7"/>
+          </svg>
+          Parish bulletins <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  {{ end }}
+
+  <section class="parish-life measure">
+    <div>
+      <p class="caption">Parish life</p>
+      <h2>{{ if $winter }}Around the crib{{ else }}Here in Ansdell{{ end }}</h2>
+      {{ if $winter }}
+        <p>At the Children’s Mass on Christmas Eve, children and adults are welcome to dress as someone from the Christmas story.</p>
+        <p>For the candlelit Mass at St Peter’s in Lytham, join us for carols and readings from 7.30 pm.</p>
+      {{ else }}
+        <p>Our first Mass was celebrated in 1908 in the building we now use as the parish hall. Today we share parish life with St Peter’s in Lytham.</p>
+        <p>If you’re new to Ansdell or just here for a few days, you’re very welcome to join us.</p>
+      {{ end }}
+      <div class="life-links">
+        {{ if not $winter }}
+          <a class="text-link" href="{{ relURL "news/" }}">Parish news <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="{{ relURL "bulletins/" }}">Bulletins &amp; email subscription <span aria-hidden="true">→</span></a>
+        {{ end }}
+        <a class="text-link" href="{{ relURL "history/" }}">Our history <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    {{ if $winter }}
+      {{ $photo := resources.Get "gallery/three/IMG_0056.jpg" }}
+      {{ $feature := $photo.Fill "1000x740 Center webp q81" }}
+      <img src="{{ $feature.RelPermalink }}" width="1000" height="740" alt="The Nativity scene in the parish crib" loading="lazy">
+    {{ else }}
+      {{ $photo := resources.Get "gallery/four/Church-Exposition-8.jpg" }}
+      {{ $feature := $photo.Resize "1280x webp q89" }}
+      <figure class="life-photo">
+        <img src="{{ $feature.RelPermalink }}" width="{{ $feature.Width }}" height="{{ $feature.Height }}" alt="The monstrance and candles during Eucharistic Adoration at St Joseph’s" loading="lazy">
+      </figure>
+    {{ end }}
+  </section>
+  <div class="care">
+    <div class="measure">
+      <h2><a href="{{ relURL "st-josephs-care/" }}">St Joseph’s Care</a></h2>
+      <p>If you or someone you know needs practical help, our volunteers are here to listen.</p>
+      <div><a href="tel:07840112265">07840 112 265</a><small>Every day, 9 am to 7 pm</small></div>
+    </div>
+  </div>
+  <section class="measure more">
+    <h2>Our church</h2>
+    <details>
+      <summary>About the parish</summary>
+      <div class="page-prose">{{ .Content }}</div>
+    </details>
+    {{ if .HasShortcode "homephotos" }}{{ partial "parish-photos.html" . }}{{ end }}
   </section>
 {{ end }}

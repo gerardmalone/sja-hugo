@@ -1,4 +1,6 @@
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ relURL "css/custom.css" }}">
+{{ $style := resources.Get "parish/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+{{ $season := cond site.Params.christmas "parish/christmas.css" "parish/year-round.css" }}
+{{ $parts := slice (resources.Get $season) (resources.Get "parish/gallery.css") }}
+{{ $theme := $parts | resources.Concat $season | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $theme.RelPermalink }}" integrity="{{ $theme.Data.Integrity }}">

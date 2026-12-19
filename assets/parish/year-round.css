@@ -1,0 +1,99 @@
+/* Sage and ivory. Loaded only for the year-round site. */
+.sage { --paper: #f9faf6; --ink: #253f34; --accent: #496453; --muted: #53635a; --rule: #cfd9cd; --band: #e7eee4; --fine: #99ad9b; }
+body.rd { --head: var(--paper); --highlight: var(--accent); --cover: var(--paper); --cover-ink: var(--ink); --cover-rule: var(--rule); --framesize: min(89%,1260px); font-size: 16px; }
+.parish-head .measure { min-height: 102px; }
+.parish-head .signature img { width: 74px; }
+.parish-head .signature span:last-child { font-size: 2rem; font-weight: 460; letter-spacing: -.035em; }
+.parish-head .signature small { text-transform: none; font-size: 14px; letter-spacing: .01em; color: var(--muted); font-weight: 470; margin-top: 4px; }
+.parish-head nav a { font-weight: 500; }
+.menu-trigger { font-weight: 500; }
+.menu-trigger:after { border-width: 1px; }
+.cloister-cover .measure { padding: 52px 0; gap: 7%; grid-template-columns: 1.1fr 1fr; align-items: center; }
+.arch { outline: none; }
+.arch img { height: auto; object-fit: cover; }
+.welcome h1 { font-size: clamp(42px,4.25vw,68px); letter-spacing: -.033em; font-weight: 410; margin: 0 0 25px; line-height: 1.08; }
+.welcome h1 em { display: inline; font-weight: 400; }
+.services dt { font-size: 17px; font-weight: 580; line-height: 1.28; }
+.services small { font-size: 15px; color: var(--muted); margin-top: 4px; }
+.services dd { font-size: 29px; font-weight: 400; letter-spacing: -.025em; }
+.services dl { margin: 0 0 21px; }
+.services .text-link { font-size: 15px; font-weight: 530; gap: 12px; border: 0; padding: 0; }
+.services .text-link span { font-size: 20px; }
+.address-line .measure { padding-block: 24px; }
+.address-line a { font-size: 15px; font-weight: 500; display: flex; align-items: center; gap: 9px; }
+.address-line svg { height: 18px; width: 18px; flex-shrink: 0; }
+.care { background: var(--band); color: var(--ink); }
+.parish-life h2, .more h2 { font-size: clamp(34px,3.2vw,50px); }
+.parish-life .caption { font-weight: 570; font-size: 11px; color: var(--muted); }
+.life-links a, .more summary { font-weight: 530; }
+.sage .arch { border-radius: 50% 50% 0 0 / 35% 35% 0 0; }
+.sage .arch img { aspect-ratio: 1; object-position: 52% 55%; }
+.sage .welcome h1 { text-align: center; }
+.sage .services { text-align: center; }
+.sage .services dl { text-align: left; }
+.sage .services .text-link { border-bottom: 1px solid var(--fine); padding-bottom: 3px; }
+.sage .ornament { display: flex; align-items: center; gap: 15px; justify-content: center; color: var(--accent); margin: 0 auto 20px; max-width: 192px; }
+.sage .ornament:before, .sage .ornament:after { content: ""; height: 1px; background: var(--fine); flex: 1; }
+
+@media (max-width:1050px) {
+  .parish-head .measure { padding: 14px 0; gap: 12px; }
+  .cloister-cover .measure { gap: 5%; }
+}
+
+@media (max-width:760px) {
+  body.rd { --framesize: calc(100% - 48px); }
+  .parish-head .measure { width: calc(100% - 36px); min-height: 83px; padding: 11px 0; }
+  .parish-head .signature img { width: 57px; }
+  .parish-head .signature { gap: 10px; }
+  .parish-head .signature span:last-child { font-size: 26px; }
+  .parish-head .signature small { font-size: 11.5px; letter-spacing: 0; font-weight: 500; }
+  .menu-trigger { font-size: 14px; gap: 9px; }
+  .menu-trigger:after { width: 18px; height: 6px; }
+  .cloister-cover .measure { grid-template-columns: 100%; padding: 0 0 28px; gap: 0; border: 0; }
+  .arch { grid-column: 1; grid-row: 1; width: 100%; max-width: none; margin: 0; }
+  .welcome h1 { font-size: clamp(34px,9.8vw,44px); margin: 0 0 17px; }
+  .services dt { font-size: 16px; }
+  .services small { font-size: 14px; margin-top: 3px; }
+  .services dd { font-size: 25px; margin-top: 4px; }
+  .services dl div { padding: 13px 0; }
+  .services dl { margin-bottom: 18px; }
+  .services .text-link { font-size: 14.5px; }
+  .address-line .measure { padding: 21px 0; gap: 13px; }
+  .address-line a { font-size: 14px; }
+  .sage .ornament { display: none; }
+  .sage .cloister-cover .measure { padding-top: 14px; }
+  .sage .arch { border-radius: 50% 50% 0 0 / 42% 42% 0 0; }
+  .sage .arch img { aspect-ratio: 1.57; object-position: 50% 55%; }
+  .sage .welcome { padding-top: 27px; }
+  .sage .welcome h1 { font-size: clamp(34px,9.6vw,46px); }
+}
+
+@media (max-width:370px) {
+  .parish-head .signature small { font-size: 10px; }
+  .parish-head .signature img { width: 46px; }
+  .parish-head .signature span:last-child { font-size: 23px; }
+  .menu-trigger { gap: 6px; }
+  .parish-head .measure { width: calc(100% - 26px); gap: 5px; }
+  .services small { font-size: 13px; }
+  .services dd { font-size: 22px; }
+  .services dl div { gap: 6px; }
+}
+.welcome h1 em { margin-left: .04em; }
+
+@media (min-width:1051px) {
+  .parish-head nav { gap: clamp(15px,1.85vw,36px); }
+}
+
+/* Here in Ansdell */
+.parish-life .life-photo { margin: 1em 40px; }
+.parish-life .life-photo img { width: 100%; height: auto; }
+
+@media (max-width:760px) {
+  .parish-life { padding-block: 34px 38px; gap: 0; }
+  .parish-life > div { display: contents; }
+  .parish-life h2 { margin-top: 11px; margin-bottom: 17px; }
+  .parish-life .life-photo { grid-row: 3; margin: 0 min(40px, 10.26vw) 16px; }
+  .parish-life p:last-of-type { margin-bottom: 0; }
+  .parish-life .life-links { margin-top: 20px; }
+  .parish-life .life-links a { font-size: 15px; padding: 12px 0; }
+}

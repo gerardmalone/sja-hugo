@@ -1,0 +1,73 @@
+{{ $collections := slice
+  (dict
+    "title" "Exterior views"
+    "cover" "parish/gallery/exterior.webp"
+    "alt" "The path to the church and tower"
+    "copy" "The church seen from outside and in its surroundings."
+    "path" "static/images/gallery/one"
+    "public" "images/gallery/one"
+  )
+  (dict
+    "title" "Architectural details"
+    "cover" "parish/gallery/arches.webp"
+    "alt" "Stone arches and stained glass in the side aisle"
+    "copy" "Carved details, angles, and smaller moments from inside the building."
+    "path" "static/images/gallery/two"
+    "public" "images/gallery/two"
+  )
+  (dict
+    "title" "Quiet interiors"
+    "cover" "parish/gallery/organ.webp"
+    "alt" "The organ loft seen from the nave"
+    "copy" "A smaller set of calm interior photographs."
+    "path" "static/images/gallery/three"
+    "public" "images/gallery/three"
+  )
+  (dict
+    "title" "Worship & seasons"
+    "cover" "parish/gallery/seasons.webp"
+    "alt" "St Joseph’s sanctuary decorated for Christmas"
+    "copy" "Larger liturgical and devotional scenes from parish life."
+    "path" "static/images/gallery/four"
+    "public" "images/gallery/four"
+  )
+}}
+
+<section class="home-photos">
+  <p class="section-kicker home-photos__label">Church Photos</p>
+  <div class="home-photo-collections">
+    {{ range $collection := $collections }}
+      {{ $files := readDir $collection.path }}
+      {{ $cover := resources.Get $collection.cover }}
+      {{ $thumb := $cover.Resize "640x webp q86" }}
+      <details class="home-photo-collection" name="parish-gallery">
+        <summary class="home-photo-collection__summary">
+          <img class="thumb" src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" alt="">
+          <span class="home-photo-collection__title">{{ $collection.title }}</span>
+        </summary>
+        <p class="home-photo-collection__copy">{{ $collection.copy }}</p>
+        <div class="home-photo-grid">
+          <a class="home-photo-card" href="{{ $cover.RelPermalink }}" target="_blank" rel="noreferrer">
+            <img src="{{ $thumb.RelPermalink }}" alt="{{ $collection.alt }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async">
+          </a>
+          {{ range $files }}
+            {{ $assetPath := printf "%s/%s" $collection.path .Name }}
+            {{ $srcPath := printf "/%s/%s" $collection.public .Name }}
+            {{ $meta := imageConfig $assetPath }}
+            {{ $alt := replaceRE "\\.[^.]+$" "" .Name | replaceRE "[-_]" " " | humanize }}
+            <a class="home-photo-card" href="{{ $srcPath }}" target="_blank" rel="noreferrer">
+              <img
+                src="{{ $srcPath }}"
+                alt="{{ $alt }}"
+                width="{{ $meta.Width }}"
+                height="{{ $meta.Height }}"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
+          {{ end }}
+        </div>
+      </details>
+    {{ end }}
+  </div>
+</section>
